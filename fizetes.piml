@@ -1,0 +1,17 @@
+@startuml
+start
+:Termék kiválasztása;
+:Rendelés leadása;
+:Fizetési mód választása (bankkártya);
+:Kártyaadatok megadása;
+
+if (Autorizáció sikeres?) then (igen)
+  :Rendelés visszaigazolása;
+  :Számla kiállítása;
+  :Szállítás / Átvétel;
+  stop
+else (nem)
+  :Hibaüzenet / Új próbálkozás;
+  stop
+endif
+@enduml
